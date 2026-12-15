@@ -1,6 +1,6 @@
 /**
  * Main JavaScript File
- * Version: 3.2
+ * Version: 6.96
  * Author: Ahmed Ikram
  * Description: Handles all interactive elements, animations, and navigation logic.
  */
@@ -254,7 +254,7 @@ function initNavigation() {
         // Projects filters share the same ID, so we only track the main section.
         const sections = [
             'home', 
-            'about-all', 'about-journey', 'about-difference', 'about-looking', 'about-beyond',
+            'about-all', 'about-journey', 'about-looking',
             'projects', 
             'case-study',
             'case-study-overview', 'case-study-stats', 'case-study-architecture', 'case-study-detection', 'case-study-rag', 'case-study-delivery',
@@ -501,6 +501,10 @@ function initProjectFilters() {
                 });
 
                 group.style.display = visibleCount ? '' : 'none';
+
+                // Open the coursework disclosure when a non-"all" filter has visible cards inside it
+                const coursework = group.querySelector('#coursework');
+                if (coursework && visibleCount && filterValue !== 'all') coursework.open = true;
             });
         });
     });

@@ -4,6 +4,8 @@ A personal portfolio site built from scratch with vanilla HTML, CSS, and JavaScr
 
 **Live site:** <https://ahmedikram05.github.io/Online-Portfolio/index.html>
 
+**Availability:** seeking graduate roles from June 2027. The six flagship projects are presented as dated 2026 receipts (deployed during 2026, since torn down due to costs) - metrics on the site are from those runs, not live services.
+
 ## Features
 
 - Scroll-driven logo morph - "Ahmed Ikram" dissolves into the `</AI>` mark as you leave the top of the page, in the navbar and the mobile burger menu
@@ -16,7 +18,7 @@ A personal portfolio site built from scratch with vanilla HTML, CSS, and JavaScr
 ## Tech Stack
 
 - **HTML5 / CSS3 / vanilla JavaScript** - zero dependencies, no build step
-- **Self-hosted Font Awesome subset** (59 icons) for social and UI icons
+- **Self-hosted Font Awesome subset** (100+ icons) for social and UI icons
 - **Google Fonts** - Source Serif 4 (body) + JetBrains Mono (brand/code)
 - **Formspree** - contact form backend
 - **GitHub Pages** - hosting
