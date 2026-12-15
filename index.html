@@ -199,7 +199,7 @@
                 <div class="card" data-animate>
                     <div class="card-body">
                         <p class="card-text">My strongest work ships end-to-end with real guardrails. LAAD began as an industry project where I led a 7-person Agile team at NCR Atleos, running weekly stakeholder demos, then rebuilt it solo: a LangGraph hybrid RAG (0.708 vs 0.350 recall), a 3-layer anomaly detector reaching 0.94 macro-F1 on a temporal holdout over a live Kafka stream, and OpenTelemetry/Jaeger tracing across services.</p>
-                        <p class="card-text">Solo: SWE-Qwen (7&times; fix rate, 17.20% vs 2.46%, 1,886 tests), StockLens (1,844 backend tests at 90% coverage; GlobalLSTM 53.17%, n=2,221), DevSync (1,967 tests, ran on GKE in Sep 2026), WikiStream (58.9M+ events, 410 CI tests) and a W3C Azure ETL &rarr; Power BI platform (875 pytest + 128 dbt tests). Every flagship is gated by its own suite &mdash; test counts are on each project card below.</p>
+                        <p class="card-text">Solo: SWE-Qwen (7&times; fix rate, 17.20% vs 2.46%, 1,886 tests), StockLens (1,844 backend tests at 90% coverage; GlobalLSTM 53.17%, n=2,221), DevSync (1,967 tests, ran on GKE in Sep 2026), WikiStream (58.9M+ events, 410 CI tests) and a W3C Azure ETL &rarr; Power BI platform (875 pytest + 128 dbt tests). Every flagship is gated by its own suite - test counts are on each project card below.</p>
                     </div>
                 </div>
             </div>
@@ -240,13 +240,18 @@
 
             <div class="project-group" data-group="featured">
                 <h3 class="section-title">Featured Work</h3>
-                <p class="text-muted">All six flagship projects were deployed during 2026 and have since been torn down with deploys gated off due to  (see each repo README) &mdash; the metrics below are dated receipts from those runs, not live services.</p>
+                <p class="text-muted">All six flagship projects were deployed during 2026 and have since been torn down with deploys gated off due to costs (see each repo README).</p>
 
                 <div class="services">
                 <!-- Project: Stocklens -->
                 <div class="card project-card accent-stocklens" data-category="mobile ai-ml" data-accent>
                     <div class="card-img-wrapper">
                         <img src="assets/images/banners/stocklens.svg" alt="StockLens" loading="lazy" decoding="async" width="1200" height="630">
+                        <div class="card-overlay">
+                            <a href="https://github.com/AhmedIkram05/stocklens" target="_blank" class="btn btn-hero-secondary">
+                                <i class="fab fa-github"></i>View Code
+                            </a>
+                        </div>
                         <a href="https://github.com/AhmedIkram05/stocklens" target="_blank" class="view-code-pill" aria-label="View Code">View Code</a>
                     </div>
                     <div class="card-body">
@@ -273,6 +278,11 @@
                 <div class="card project-card accent-w3c" data-category="data" data-accent>
                     <div class="card-img-wrapper">
                         <img src="assets/images/banners/w3c.svg" alt="W3C Web Logs ETL Pipeline" loading="lazy" decoding="async" width="1200" height="630">
+                        <div class="card-overlay">
+                            <a href="https://github.com/AhmedIkram05/w3c-etl-pipeline" target="_blank" class="btn btn-hero-secondary">
+                                <i class="fab fa-github"></i>View Code
+                            </a>
+                        </div>
                         <a href="https://github.com/AhmedIkram05/w3c-etl-pipeline" target="_blank" class="view-code-pill" aria-label="View Code">View Code</a>
                     </div>
                     <div class="card-body">
@@ -297,6 +307,11 @@
                 <div class="card project-card accent-devsync" data-category="web" data-accent>
                     <div class="card-img-wrapper">
                         <img src="assets/images/banners/devsync.svg" alt="DevSync" loading="lazy" decoding="async" width="1200" height="630">
+                        <div class="card-overlay">
+                            <a href="https://github.com/AhmedIkram05/devsync" target="_blank" class="btn btn-hero-secondary">
+                                <i class="fab fa-github"></i>View Code
+                            </a>
+                        </div>
                         <a href="https://github.com/AhmedIkram05/devsync" target="_blank" class="view-code-pill" aria-label="View Code">View Code</a>
                     </div>
                     <div class="card-body">
@@ -320,11 +335,16 @@
                 <div class="card project-card accent-laad" data-category="data ai-ml web" data-accent>
                     <div class="card-img-wrapper">
                         <img src="assets/images/banners/laad.svg" alt="LAAD - ATM Log Aggregation &amp; Anomaly Detection" loading="lazy" decoding="async" width="1200" height="630">
+                        <div class="card-overlay">
+                            <a href="https://github.com/AhmedIkram05/laad" target="_blank" class="btn btn-hero-secondary">
+                                <i class="fab fa-github"></i>View Code
+                            </a>
+                        </div>
                         <a href="https://github.com/AhmedIkram05/laad" target="_blank" class="view-code-pill" aria-label="View Code">View Code</a>
                     </div>
                     <div class="card-body">
                         <h4 class="card-title">ATM Log Aggregation, Anomaly Detection & Diagnostics Platform</h4>
-                        <p class="card-text">Led a 7-person Agile team for NCR Atleos, then rebuilt solo. Kafka KRaft at ~100 msg/s (2.5M events) feeds 3-layer detection (XGBoost 8-class + Isolation Forest + MAD Z-score + 7 heuristics; 0.94 macro-F1 temporal holdout) and a hybrid RAG assistant (dense + BM25, RRF k=60, cross-encoder reranking) with a 12-tool MCP server and a System One (Jev) decision layer 18&times; cheaper. RAGAS agentic recall 0.708 vs 0.350, precision 0.874 on a 50-query golden set with 83% human agreement; OpenTelemetry rag.*/decision.* spans to Jaeger. Terraform on AWS (ECS Fargate/RDS/S3/SageMaker, 7 least-privilege IAM roles). Tests: 2,540 (2,040 backend + 490 Vitest + 10 Playwright, recounted 2026-12-15).</p>
+                        <p class="card-text">Led a 7-person Agile team for NCR Atleos, then rebuilt solo. Kafka KRaft at ~100 msg/s (2.5M events) feeds 3-layer detection (XGBoost 8-class + Isolation Forest + MAD Z-score + 7 heuristics; 0.94 macro-F1 temporal holdout) and a hybrid RAG assistant (dense + BM25, RRF k=60, cross-encoder reranking) with a 12-tool MCP server and a System One (Jev) decision layer 18&times; cheaper. RAGAS agentic recall 0.708 vs 0.350, precision 0.874 on a 50-query golden set with 83% human agreement; OpenTelemetry rag.*/decision.* spans to Jaeger. Terraform on AWS (ECS Fargate/RDS/S3/SageMaker, 7 least-privilege IAM roles). Tests: 2,540 (2,040 backend + 490 Vitest + 10 Playwright.</p>
                         <div class="tech-stack">
                             <span class="badge">Python</span>
                             <span class="badge">FastAPI</span>
@@ -346,6 +366,11 @@
                     <div class="card-img-wrapper">
                         <img src="assets/images/banners/sweqwen.svg" alt="SWE-Qwen" loading="lazy" decoding="async" width="1200" height="630">
                         <a href="https://github.com/AhmedIkram05/SWE-Qwen" target="_blank" class="view-code-pill" aria-label="View Code">View Code</a>
+                        <div class="card-overlay">
+                            <a href="https://github.com/AhmedIkram05/SWE-Qwen" target="_blank" class="btn btn-hero-secondary">
+                                <i class="fab fa-github"></i>View Code
+                            </a>
+                        </div>
                     </div>
                     <div class="card-body">
                         <h4 class="card-title">SWE-Qwen</h4>
@@ -369,10 +394,15 @@
                     <div class="card-img-wrapper">
                         <img src="assets/images/banners/wikistream.svg" alt="WikiStream" loading="lazy" decoding="async" width="1200" height="630">
                         <a href="https://github.com/AhmedIkram05/WikiStream" target="_blank" class="view-code-pill" aria-label="View Code">View Code</a>
+                        <div class="card-overlay">
+                            <a href="https://github.com/AhmedIkram05/WikiStream" target="_blank" class="btn btn-hero-secondary">
+                                <i class="fab fa-github"></i>View Code
+                            </a>
+                        </div>
                     </div>
                     <div class="card-body">
                         <h4 class="card-title">WikiStream</h4>
-                        <p class="card-text">An async Python SSE consumer streamed Wikipedia edits into ClickHouse &mdash; 58,938,615 events captured 2026-08-14 (58.9M+), 565.5 events/sec average over 24h with bursts of 5,655 ev/s and zero drops. Pydantic schema-on-write, ReplacingMergeTree deduplication, DLQ routing and an fsync Last-Event-ID cursor with a 50k dedup ring kept it lossless; queries ran 15&times; faster at p50 / 13&times; at p99 scanning ~200&times; fewer rows via 3 SummingMergeTree materialised views. Hourly ClickHouse &rarr; BigQuery exports (GCS staging, 2h-overlap MERGE, SUMS parity) sit behind an 11-check hourly data-quality gate with Grafana/Slack alerts, on GCP Terraform with WIF at ~$41/month. Tests: 410 CI tests with a 100% coverage gate on consumer modules.</p>
+                        <p class="card-text">An async Python SSE consumer streamed Wikipedia edits into ClickHouse - 58,938,615 events captured 2026-08-14 (58.9M+), 565.5 events/sec average over 24h with bursts of 5,655 ev/s and zero drops. Pydantic schema-on-write, ReplacingMergeTree deduplication, DLQ routing and an fsync Last-Event-ID cursor with a 50k dedup ring kept it lossless; queries ran 15&times; faster at p50 / 13&times; at p99 scanning ~200&times; fewer rows via 3 SummingMergeTree materialised views. Hourly ClickHouse &rarr; BigQuery exports (GCS staging, 2h-overlap MERGE, SUMS parity) sit behind an 11-check hourly data-quality gate with Grafana/Slack alerts, on GCP Terraform with WIF at ~$41/month. Tests: 410 CI tests with a 100% coverage gate on consumer modules.</p>
                         <div class="tech-stack">
                             <span class="badge">Python</span>
                             <span class="badge">asyncio</span>
@@ -400,6 +430,11 @@
                 <div class="card project-card accent-haggis" data-category="ai-ml" data-accent>
                     <div class="card-img-wrapper">
                         <img src="assets/images/banners/haggis.svg" alt="Haggis Predictive Modeling" loading="lazy" decoding="async" width="1200" height="630">
+                        <div class="card-overlay">
+                            <a href="https://github.com/AhmedIkram05/haggis-predictive-modeling" target="_blank" class="btn btn-hero-secondary">
+                                <i class="fab fa-github"></i>View Code
+                            </a>
+                        </div>
                         <a href="https://github.com/AhmedIkram05/haggis-predictive-modeling" target="_blank" class="view-code-pill" aria-label="View Code">View Code</a>
                     </div>
                     <div class="card-body">
@@ -421,6 +456,11 @@
                 <div class="card project-card accent-unixvcs" data-category="systems" data-accent>
                     <div class="card-img-wrapper">
                         <img src="assets/images/banners/unixvcs.svg" alt="Unix Version Control System" loading="lazy" decoding="async" width="1200" height="630">
+                        <div class="card-overlay">
+                            <a href="https://github.com/AhmedIkram05/unix-version-control-system" target="_blank" class="btn btn-hero-secondary">
+                                <i class="fab fa-github"></i>View Code
+                            </a>
+                        </div>
                         <a href="https://github.com/AhmedIkram05/unix-version-control-system" target="_blank" class="view-code-pill" aria-label="View Code">View Code</a>
                     </div>
                     <div class="card-body">
@@ -477,12 +517,12 @@
                 <h3>The Problem</h3>
                 <p class="text-muted">NCR Atleos ATMs generate MBs of log data each day across several sources, application logs, hardware sensor metrics, terminal handler logs, Kafka, Prometheus, Windows OS and GCP cloud metrics. Field engineers are flying blind: faults surface only after customers report them, and root-causing a single ATM meant grepping millions of unstructured lines by hand.</p>
                 <h3>My Role</h3>
-                <p class="text-muted">LAAD began as an NCR Atleos industry project that I led as part of a 7-person Agile team, running weekly stakeholder demos that translated progress for engineers and a non-technical product manager. After the module ended, I continued independently throughout the summer and substantially rebuilt the system solo &mdash; the majority of the current architecture was designed, implemented and deployed by me alone.</p>
+                <p class="text-muted">LAAD began as an NCR Atleos industry project that I led as part of a 7-person Agile team, running weekly stakeholder demos that translated progress for engineers and a non-technical product manager. After the module ended, I continued independently throughout the summer and substantially rebuilt the system solo - the majority of the current architecture was designed, implemented and deployed by me alone.</p>
                 <ul>
                     <li><strong>2.5M events</strong> every 24 hours at ~100 messages/second with zero loss</li>
                     <li><strong>0.94 macro-F1</strong> on a purged temporal holdout for the XGBoost detection ensemble</li>
                     <li><strong>0.708 context recall</strong> from the agentic RAG assistant, 2&times; the deterministic baseline, with CI blocking any RAGAS regression &gt;0.05</li>
-                    <li><strong>18&times; cheaper typed decision layer</strong> via System One (TypeSafe Jev) &mdash; 83% agreement with human verdicts</li>
+                    <li><strong>18&times; cheaper typed decision layer</strong> via System One (TypeSafe Jev) - 83% agreement with human verdicts</li>
                 </ul>
             </div>
         </section>
@@ -505,7 +545,7 @@
                 <div class="card">
                     <div class="card-body">
                         <h3 class="card-title stat-number">2,540</h3>
-                        <p class="card-text">Automated tests: 2,040 backend, 490 Vitest, 10 Playwright (recounted 15 Dec 2026)</p>
+                        <p class="card-text">Automated tests: 2,040 backend, 490 Vitest, 10 Playwright</p>
                     </div>
                 </div>
                 <div class="card">
@@ -547,9 +587,9 @@
                 <p>I spent a day tuning partitions before I noticed gzip was off. Around 100 messages a second, about 2.5M events a day from seven sources, Kafka was the quietest part of the stack. The work was in the choices I made before data touched the wire.</p>
                 <p>I turned on gzip at the producer and payload size fell by about 65 percent. Roughly 250KB per second on the wire became about 85KB. Disk usage fell from 3.5GB a day to 1.2GB. No new service. Just a flag and CPU we already paid for. That single setting covered a week of retention before we talked about disks.</p>
                 <p>The topology stayed plain. Two KRaft topics, three partitions each, seven days of retention. Enough parallelism to keep lag flat. Enough history to replay a bad deploy without reaching for a backup. KRaft removed a quorum I had to look after with ZooKeeper. Two topics kept ingest separate from processing and kept the system easy to follow.</p>
-                <p>I locked three settings and left them there. Acks all. Retries five. Manual offset commits. Early on I relied on autocommit and lost the tail when a consumer restarted mid batch. Those messages never came back. Now we only commit after the batch flush succeeds &mdash; and a failed DLQ push suppresses the commit too, so nothing is ever committed away without a durable copy. That discipline is why the pipeline holds zero loss at 2.5M a day. Retries alone would have created duplicates, so deduplication has to live alongside them.</p>
-                <p>Deduplication is by message_id, and the order matters: the consumer checks each id without marking it up front, buffers the rows, and only marks ids as seen after that topic&rsquo;s flush succeeds. The database write is additionally idempotent &mdash; a partial unique index on message_id plus ON CONFLICT DO NOTHING &mdash; so a redelivery after a crash between flush and commit cannot double-insert. The Chroma and counter side effects wait until after the flush too, for the same reason. When Redis is unavailable a 10K in-memory LRU covers the check. Each layer alone missed cases; together they make consumer handling idempotent, see the <a href="https://github.com/AhmedIkram05/laad" target="_blank" rel="noopener">pipeline code</a>.</p>
-                <p>The failure path gets the same care as the happy path. Records the pipeline cannot process go to a Redis Stream DLQ. Nothing replays them automatically; an operator replays a bounded batch back onto its topic once the cause is fixed, and each entry is deleted only after the broker acknowledges it. The ones that keep failing stay visible until then. Watching that queue showed me where parsers were brittle, where schema drift crept in, and where backpressure started. I learned more from that queue than from any dashboard.</p>
+                <p>I locked three settings and left them there. Acks all. Retries five. Manual offset commits. Early on I relied on autocommit and lost the tail when a consumer restarted mid batch. Those messages never came back. Now we only commit after both Postgres and Chroma confirm the write. That discipline is why the pipeline holds zero loss at 2.5M a day. Retries alone would have created duplicates, so deduplication has to live alongside them.</p>
+                <p>Deduplication runs in two layers. The Redis SET is the durable check. A 10K in memory LRU handles the hot path without a network call. The LRU catches the immediate resends that come within seconds. Redis catches anything that returns after a restart. Each layer alone missed cases. Together they make consumer handling idempotent, see the <a href="https://github.com/AhmedIkram05/laad" target="_blank" rel="noopener">pipeline code</a>.</p>
+                <p>The failure path gets the same care as the happy path. Records the pipeline cannot process go to a Redis Stream DLQ with backoff at 5 seconds, then 10, then 20. Most recover on the second try. The ones that keep failing stay visible and replayable. Watching that queue showed me where parsers were brittle, where schema drift crept in, and where backpressure started. I learned more from the retry pattern than from any dashboard.</p>
                 <p>At 100 messages a second the job is to make loss hard and replay simple. These numbers are the receipt that it stays that way.</p>
             </aside>
             <div class="services">
@@ -571,7 +611,7 @@
                         <ul>
                             <li>XGBoost: 48 engineered features, 8 anomaly classes, <strong>99.0% accuracy, 0.94 macro-F1</strong> on a purged temporal holdout (Sep 2025 prior run, MLflow-logged; artefacts not in repo)</li>
                             <li>Isolation Forest on a dynamic highest-importance feature subset (46 indices in the Sep 2025 artefact), at a calibrated threshold</li>
-                            <li>Known faults at or above a confidence threshold calibrated on the temporal holdout (0.70 fallback for older artefacts); novel patterns flagged as UNKNOWN</li>
+                            <li>Known faults at confidence &ge; 0.70; novel patterns flagged as UNKNOWN</li>
                         </ul>
                     </div>
                 </div>
@@ -610,7 +650,7 @@
         <section data-animate class="content-wrapper section-anchor" id="case-study-rag">
             <h3 class="section-title">Agentic Hybrid RAG</h3>
             <div class="experience-item">
-                <p class="text-muted">A LangGraph agent with 12 MCP tools answers operator questions over the anomaly corpus: ChromaDB retrieval with metadata filters, cross-encoder reranking, then a temporal boost applied last so recency survives into the final ranking, then a 4-stage reasoning loop, self-consistency sampling, verbalised confidence, reflexion and citation grounding, fused into a single score (0.30 retrieval + 0.25 self-consistency + 0.25 verbalised + 0.20 grounding) via uncertainty-weighted averaging with static calibrated weights.</p>
+                <p class="text-muted">A LangGraph agent with 12 MCP tools answers operator questions over the anomaly corpus: ChromaDB retrieval with metadata filters and temporal decay, cross-encoder reranking, then a 4-stage reasoning loop, self-consistency sampling, verbalised confidence, reflexion and citation grounding, fused into a single score (0.30 retrieval + 0.25 self-consistency + 0.25 verbalised + 0.20 grounding) via uncertainty-weighted averaging with static calibrated weights.</p>
                 <div class="table-wrap"><table class="ragas-table">
                     <thead>
                         <tr>
@@ -653,7 +693,7 @@
                 <h4 id="ragas-note-title">My agent lost to a fixed retriever and why I keep the scoreboard</h4>
                 <p>My agent doubled recall after it first cut it in half. The table on this page still stings. Fixed retrieval gave 0.533 recall. My first hybrid agent fell to 0.350. I had added tools and a larger window and watched the metric move the wrong way. Faithfulness showed the same gap. Fixed at 0.982. Hybrid at 0.908. A simpler setup stayed closer to the source because it did less to drift from it.</p>
                 <p>I put feel aside and let the 50 query golden set decide. Eighty two percent human reviewed. Checked in as a baseline. Enforced in CI. Any pull request fails when faithfulness goes under 0.9, recall under 0.3, or the result slips more than 0.05 from the baseline. A gate that runs on every commit leaves no room for a story about why a drop is okay. It also kept that hybrid out of main.</p>
-                <p>The config that won reached 0.708 recall, 0.874 precision and 0.801 relevancy. The gain came from retrieval and checking. Chroma with metadata filters trims the candidate set before the model sees it. Cross encoder reranking puts the best chunk at the top, and a temporal boost applied last keeps recency in the final ranking. Then a four stage loop runs: self consistency sampling, verbalised confidence, reflexion, citation grounding. Those signals fuse at 0.30 retrieval, 0.25 self consistency, 0.25 verbalised and 0.20 grounding, then the uncertainty-weighted fusion turns the sum into a score that behaves like a probability. The full harness is in <a href="https://github.com/AhmedIkram05/laad" target="_blank" rel="noopener">the repo</a>.</p>
+                <p>The config that won reached 0.708 recall, 0.874 precision and 0.801 relevancy. The gain came from retrieval and checking. Chroma with metadata filters and temporal decay trims the candidate set before the model sees it. Cross encoder reranking puts the best chunk at the top. Then a four stage loop runs: self consistency sampling, verbalised confidence, reflexion, citation grounding. Those signals fuse at 0.30 retrieval, 0.25 self consistency, 0.25 verbalised and 0.20 grounding, then the uncertainty-weighted fusion turns the sum into a score that behaves like a probability. The full harness is in <a href="https://github.com/AhmedIkram05/laad" target="_blank" rel="noopener">the repo</a>.</p>
                 <p>Precision moved with recall this time. Fixed 0.711, hybrid 0.645, agentic 0.874. Faithfulness did not return to the fixed peak. Fixed 0.982 against agentic 0.940. That gap is the cost of extra reasoning. Each step can drift a phrase away from the source. Relevancy at 0.801 alongside recall at 0.708 told me the extra context was used and not just retrieved.</p>
                 <p>I work from a short rule now. When recall is low I fix retrieval first. Filters, decay, reranking. When faithfulness wobbles I tighten grounding before I add another tool. Twelve MCP tools were available. Most of the gain came from weighting and calibrating signals we already had. That order keeps the system honest and keeps review focused on the retrieval that feeds the model.</p>
                 <p>I almost shipped that 0.350. The harness earned its keep by saying no and by holding the line on the golden set every commit.</p>
@@ -677,8 +717,8 @@
             <h3 class="section-title">Delivery &amp; Observability</h3>
             <div class="experience-item">
                 <ul>
-                    <li><strong>2,540 automated tests</strong> (recounted 15 Dec 2026), 2,040 backend, 490 Vitest, 10 Playwright E2E, with Codecov and a checkov-hardened IaC pipeline</li>
-                    <li><strong>Zero-trust deployment</strong>, 7 least-privilege IAM roles (OIDC-based CI/CD, ECS, SageMaker, CloudWatch, MLflow), 8 secrets injected from Secrets Manager, no long-lived credentials</li>
+                    <li><strong>2,312 automated tests</strong> 1,823 backend, 479 Vitest, 10 Playwright E2E, with Codecov and a checkov-hardened IaC pipeline</li>
+                    <li><strong>Zero-trust deployment</strong>, 6 least-privilege IAM roles (OIDC-based CI/CD, ECS, SageMaker, CloudWatch, MLflow), 8 secrets injected from Secrets Manager, no long-lived credentials</li>
                     <li><strong>MLOps</strong>, MLflow on RDS with S3 artifact storage, champion alias promotion, auto-retrain on corruption, every run tagged with its git SHA</li>
                     <li><strong>Observability</strong>, vendor-neutral OpenTelemetry tracing across 4 services via OTel Collector → Jaeger (dev) on 2 golden paths with W3C context through Kafka headers; AgentTrace table, Redis Pub/Sub alerts, CloudWatch + Grafana dashboards</li>
                 </ul>
@@ -733,13 +773,13 @@
             <div class="experience-item">
                 <h4>University of Dundee</h4>
                 <p class="text-muted m-0">BSc (Hons) Computer Science (Data Science and AI) • September 2023 - June 2027 (Expected)</p>
-                <p class="text-muted m-0">Honours Project: Tiny Language Model Laboratory (in progress) &mdash; a configurable PyTorch Transformer lab for synthetic algorithmic tasks, running experiments across capacity, dataset size, difficulty and regularisation to study memorisation, overfitting, generalisation and grokking, with reproducible tracking of metrics, checkpoints and configs.</p>
+                <p class="text-muted m-0">Honours Project: Tiny Language Model Laboratory (in progress) - a configurable PyTorch Transformer lab for synthetic algorithmic tasks, running experiments across capacity, dataset size, difficulty and regularisation to study memorisation, overfitting, generalisation and grokking, with reproducible tracking of metrics, checkpoints and configs.</p>
             </div>
 
             <div class="experience-item">
                 <h4>High School of Dundee</h4>
                 <p class="text-muted m-0">Secondary Education • September 2017 - June 2023</p>
-                <p class="text-muted m-0">Computing Science classroom assistant &mdash; mentored pupils one-to-one (30+ pupils).</p>
+                <p class="text-muted m-0">Computing Science classroom assistant - mentored pupils one-to-one (30+ pupils).</p>
             </div>
         </section>
 
